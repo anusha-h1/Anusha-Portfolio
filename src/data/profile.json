@@ -9,7 +9,7 @@
   },
   "intro": "I build Java and Spring Boot APIs, design SQL databases, and bring them together in React applications.",
   "skills": {
-    "Languages": "Java, Python, JavaScript, SQL, TypeScript",
+    "Languages": "Java, Python, JavaScript, SQL",
     "Backend": "Spring Boot, Spring MVC, Spring Data JPA, Hibernate, JDBC, Spring Security, REST APIs, JWT",
     "Frontend": "React.js, HTML5, CSS3",
     "Databases": "MySQL, MongoDB, SQLite",
@@ -55,7 +55,7 @@
     {
       "title": "SQLBuddy",
       "category": "Open source",
-      "stack": "Python, FastAPI, React.js, TypeScript, SQLite, Google Gemini API",
+      "stack": "Python, FastAPI, React.js, SQLite, Google Gemini API",
       "summary": "An AI assistant that translates everyday questions into SQL and explains the query.",
       "challenge": "Generated queries can fail or be unsafe. I extended an existing Python CLI with a FastAPI service and React interface to surface validation and explain errors.",
       "features": [
@@ -67,7 +67,7 @@
     {
       "title": "ALEMARI",
       "category": "Hackathon",
-      "stack": "React.js, TypeScript, Leaflet, Vite",
+      "stack": "React.js, Leaflet, Vite",
       "summary": "A Karnataka travel discovery app that helps people plan a trip around their budget.",
       "challenge": "A list of places alone makes it hard to judge how a trip fits together. I brought destinations, interactive maps and budget-aware planning into one itinerary view.",
       "features": [
