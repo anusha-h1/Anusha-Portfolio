@@ -1,0 +1,105 @@
+{
+  "name": "Anusha Halakeri",
+  "role": "Java Full Stack Developer | Software Engineer",
+  "email": "anusha12116@gmail.com",
+  "social": {
+    "GitHub": "https://github.com/anusha-h1",
+    "LinkedIn": "https://linkedin.com/in/anusha296",
+    "LeetCode": "https://leetcode.com/u/Anusha_h12/"
+  },
+  "intro": "I build Java and Spring Boot APIs, design SQL databases, and bring them together in React applications.",
+  "skills": {
+    "Languages": "Java, Python, JavaScript, SQL, TypeScript",
+    "Backend": "Spring Boot, Spring MVC, Spring Data JPA, Hibernate, JDBC, Spring Security, REST APIs, JWT",
+    "Frontend": "React.js, HTML5, CSS3",
+    "Databases": "MySQL, MongoDB, SQLite",
+    "Foundations": "Object-oriented programming, Data structures and algorithms, MVC, Collections, Exception handling",
+    "Tools": "Git, GitHub, Maven, Postman, VS Code, Eclipse"
+  },
+  "experience": {
+    "title": "Java Full Stack Development Intern",
+    "org": "JSpiders, Bangalore",
+    "dates": "Feb 2026 – Aug 2026",
+    "tasks": [
+      "Developed and tested REST APIs using Spring Boot and Spring MVC.",
+      "Mapped MySQL entities with Spring Data JPA and Hibernate and implemented CRUD operations with JDBC.",
+      "Connected HTML, CSS and JavaScript views to backend services and managed changes with Git.",
+      "Verified stored data with SQL and traced bugs across controllers, services and repositories."
+    ]
+  },
+  "projects": [
+    {
+      "title": "Employee Management System",
+      "category": "Java backend",
+      "stack": "Java, Spring Boot, Spring Security, JWT, Spring Data JPA, Hibernate, MySQL",
+      "summary": "A Spring Boot backend for employee records, departments and payroll.",
+      "challenge": "Different teams need different access to employee data. I used JWT authentication and role-based permissions for Admin, HR and Employee accounts.",
+      "features": [
+        "CRUD APIs for employee records",
+        "Layered services and MySQL persistence"
+      ],
+      "repo": "Employee-Management-System"
+    },
+    {
+      "title": "Modular E-Commerce Platform",
+      "category": "Full stack",
+      "stack": "Java, Spring Boot, React.js, REST APIs, MySQL, JWT, Razorpay",
+      "summary": "A React storefront with a Spring Boot API for shopping, checkout and order tracking.",
+      "challenge": "Two shoppers can try to buy the same item. Checkout locks inventory rows and reserves available stock before payment verification.",
+      "features": [
+        "Catalog filters, wishlist and shopping cart",
+        "Razorpay test checkout and an admin dashboard"
+      ],
+      "repo": ""
+    },
+    {
+      "title": "SQLBuddy",
+      "category": "Open source",
+      "stack": "Python, FastAPI, React.js, TypeScript, SQLite, Google Gemini API",
+      "summary": "An AI assistant that translates everyday questions into SQL and explains the query.",
+      "challenge": "Generated queries can fail or be unsafe. I extended an existing Python CLI with a FastAPI service and React interface to surface validation and explain errors.",
+      "features": [
+        "Natural language to SQL with Gemini",
+        "Query explanations, safety checks and history"
+      ],
+      "repo": "open-source-agents"
+    },
+    {
+      "title": "ALEMARI",
+      "category": "Hackathon",
+      "stack": "React.js, TypeScript, Leaflet, Vite",
+      "summary": "A Karnataka travel discovery app that helps people plan a trip around their budget.",
+      "challenge": "A list of places alone makes it hard to judge how a trip fits together. I brought destinations, interactive maps and budget-aware planning into one itinerary view.",
+      "features": [
+        "Interactive destination maps",
+        "Budget-aware itinerary planning"
+      ],
+      "repo": "Alemari",
+      "demo": "https://alemariweb.netlify.app/"
+    }
+  ],
+  "awards": [
+    [
+      "Fork, Build & Merge",
+      "GDG Cloud Bengaluru",
+      "Selected among the top 3% of applicants and contributed to SQLBuddy at the open-source event held at Google Ananta."
+    ],
+    [
+      "Kannada Digital Innovation Hackathon 2026",
+      "Hackathon",
+      "Developed and deployed ALEMARI to help travelers explore Karnataka and plan itineraries."
+    ]
+  ],
+  "education": [
+    [
+      "2022 – 2026",
+      "B.E. in Computer Science and Engineering",
+      "Jain College of Engineering & Technology, Hubli",
+      "CGPA 8.13"
+    ]
+  ],
+  "certifications": [
+    "Java Full Stack Development — JSpiders, Bangalore",
+    "Database and SQL — Infosys Springboard"
+  ]
+}

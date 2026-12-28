@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.local/
+.env*
+*.log
+*.tsbuildinfo
+*.pdf
+!public/Anusha-Halakeri.pdf
+.vercel/
